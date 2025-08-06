@@ -25,7 +25,7 @@ A simple, efficient load balancer implemented in C++ using an object-oriented ap
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -130,23 +130,5 @@ node index.js
 
 ---
 
-## 📝 License
 
-This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for more details.
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to fork the repository, submit issues, or create pull requests.
-
----
-
-## 🌟 Future Work
-
-- Add support for more sophisticated load-balancing algorithms (e.g., round-robin, IP-hash).
-- Implement health checks for backend servers.
-- Add dynamic scaling of backend servers.
-
----
 
